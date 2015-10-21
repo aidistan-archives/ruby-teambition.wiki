@@ -1,1 +1,4 @@
-Welcome to the ruby-teambition wiki!
+### 目录
+- [应用场景：直接包含](应用场景：直接包含)
+- [应用场景：派生扩展](应用场景：派生扩展)
+- [应用场景：Rails 应用](应用场景：Rails 应用)
