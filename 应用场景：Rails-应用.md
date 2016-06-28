@@ -32,7 +32,7 @@ end
 通过宏风格函数 `has_teambition_account` 混入 API，可选参数：
 
 - :token : 模型存储 token 的字段，与上面迁移脚本中的字段相同
-- :namesapce : 混入 API 的子命名空间（nil 时，直接混入模型的命名空间）
+- :namesapce : 混入 API 的子命名空间（默认值为 `:tb`；设为 `nil` 时，直接混入模型的命名空间）
 
 ```ruby
 # app/models/user.rb
