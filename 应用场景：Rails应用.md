@@ -49,7 +49,7 @@ end
 # app/controllers/site_controller.rb
 class SiteController < ApplicationController
   def oauth2_teambition
-    if current_user.teambition_token && current_user.valid_token?
+    if current_user.teambition_token && current_user.tb.valid_token?
       flash[:success] = '已经绑定！'
       redirect_to root_path
     else
@@ -59,7 +59,7 @@ class SiteController < ApplicationController
 
   def oauth2_teambition_callback
     current_user.teambition_token = Teambition.get_access_token(params[:code])
-    current_user.teambition_id = tb.get('api/users/me')['_id']
+    current_user.teambition_id = current_user.tb.get('api/users/me')['_id']
     if @user.save
       flash[:success] = '绑定成功！'
     else
